@@ -1,0 +1,8 @@
+ID,Name,City,Education,Experience,Salary
+1,Amit,Delhi,Graduate,2.0,32000.0
+2,Riya,Mumbai,Post-Graduate,5.0,54000.0
+3,Sam,Delhi,12th Pass,,25000.0
+4,John,Bangalore,Graduate,3.0,
+5,Neha,Mumbai,Post-Graduate,4.0,58000.0
+6,Arjun,Delhi,12th Pass,1.0,
+7,Priya,Bangalore,Graduate,,41000.0
